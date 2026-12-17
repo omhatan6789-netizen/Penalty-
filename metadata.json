@@ -1,0 +1,6 @@
+{
+  "name": "دليل أفكار ألعاب تيليجرام",
+  "description": "كتالوج تفاعلي مبوّب يستعرض 24 فكرة لألعاب تيليجرام المصغرة مع شرح طريقة اللعب وميزات الانتشار داخل المجموعات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
